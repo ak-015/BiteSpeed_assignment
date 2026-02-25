@@ -1,0 +1,14 @@
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react-swc";
+
+// Vite configuration for React + TypeScript app
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    port: 5173,
+  },
+  preview: {
+    port: 4173,
+  }
+});
+
